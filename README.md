@@ -27,12 +27,5 @@ I’ll only stop when AI stops evolving — and that, I believe, is impossible.
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OsamaAI&show_icons=true&theme=tokyonight" alt="Osama's GitHub Stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OsamaAI&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
----
-
 > “Great things never come from comfort zones.”  
 > — *Osama Alghamdi*
